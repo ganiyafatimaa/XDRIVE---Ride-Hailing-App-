@@ -1,0 +1,79 @@
+
+body{
+    font-family: Arial, sans-serif;
+    background: var(--light-pink-color);
+    height: 100vh;
+    margin: 0;
+}
+
+.edit-profile-container{
+
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 120px;
+    padding-bottom: 100px;
+}
+
+.edit-profile-card{
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 15px;
+    width: 400px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+    text-align: center;
+    height: 100vh;
+}
+
+.edit-profile-card h2{
+    color: var(--primary-color);
+}
+
+.edit-profile-card input{
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    outline: none;
+}
+
+.edit-profile-card input:focus{
+    border-color: var(--secondary-color);
+}
+
+.edit-profile-card .button{
+  padding: 10px 26px ;
+    background: var(--secondary-color);
+    color: var(--white-color);
+    font-size: var(--font-size-m);
+    font-weight: var(--font-weight-medium);
+    border-radius: var(--border-radius-medium);
+    border: 2px solid transparent;
+    transition: 0.3s ease ;
+}
+
+.edit-profile-card .button:hover,
+.edit-profile-card .back{
+    color: var(--primary-color);
+    background: transparent;
+    border-color:var(--primary-color) ;
+    
+    
+}
+.edit-profile-card .back:hover{
+color: var(--primary-color);
+    background: var(--secondary-color);
+    border-color:var(--secondary-color) ;
+    
+}
+
+
+.back{
+    display: block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: var(--primary-color);
+    font-weight: var(--font-weight-bold);
+}

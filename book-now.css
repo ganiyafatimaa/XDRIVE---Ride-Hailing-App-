@@ -1,0 +1,96 @@
+/* google fonts */
+@import url("font.css");
+/* root */
+@import url("root.css");
+
+/* Book Ride Section */
+body{
+    background: var(--light-pink-color);
+}
+.book-section {
+    background: var(--light-pink-color);
+    padding-top: 100px;
+    padding-bottom: 100px;
+    max-width: var(--site-max-width);
+    
+    
+}
+
+/* Title  */
+.book-section .section-title {
+    text-align: center;
+    font-size: var(--font-size-xxl);
+    font-weight: var(--font-weight-bold);
+    color: var(--primary-color);
+    margin-bottom: 0px;
+    position: relative;
+}
+
+.book-section .section-title::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: var(--secondary-color);
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 10px;
+}
+
+/* Form  */
+.book-form {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+/* Labels */
+.book-form label {
+    font-size: var(--font-size-m);
+    font-weight: var(--font-weight-medium);
+    color: var(--primary-color);
+}
+
+/* Inputs */
+.book-form input,
+.book-form select {
+    width: 100%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: 1px solid var(--medium-grey-color);
+    font-size: var(--font-size-m);
+    outline: none;
+    transition: 0.3s ease;
+}
+
+/* Focus Effect */
+.book-form input:focus,
+.book-form select:focus {
+    border-color: var(--secondary-color);
+    box-shadow: 0 0 5px var(--secondary-color);
+}
+
+/*  button  */
+.book-form button {
+    grid-column: span 2;
+    padding: 14px;
+    background: var(--primary-color);
+    color: var(--white-color);
+    border: none;
+    border-radius: var(--border-radius-medium);
+    font-size: var(--font-size-m);
+    font-weight: var(--font-weight-medium);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+/* Hover effect */
+.book-form button:hover {
+    background: var(--secondary-color);
+}
+
+/* Responsive Mobile */
+@media (max-width: 600px) {
+    .book-form {
+        grid-template-columns: 1fr;
+    }
+}
